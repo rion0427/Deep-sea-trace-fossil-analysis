@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Hasegawa"
+    given-names: "Rion"
+    orcid: "https://orcid.org/0009-0004-1935-1529" # ★ここにあなたの16桁のORCID URLを半角で入力
+title: "リポジトリの名前や研究のタイトル"
+version: "1.0.0"
+date-released: 2026-05-17
+url: "https://github.com/あなたのユーザー名/リポジトリ名"
